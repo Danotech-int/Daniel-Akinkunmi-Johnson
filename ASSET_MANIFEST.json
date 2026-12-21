@@ -1,0 +1,194 @@
+{
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 20,
+      "sha256": "790e3169bc19b046fe55ba1da6d13b976c28363c8c00462a2195fe5faf260910"
+    },
+    {
+      "path": "CODEX_PROMPT.md",
+      "bytes": 20188,
+      "sha256": "b152df9678c02837eebdb10ed1e775902ddbf2326d7c9c8c528f9cb723d360de"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4382,
+      "sha256": "0f09e9d8ba9c99789ffcdda59ccd60fe2d6c2ee7cc91813636f64596c9cce123"
+    },
+    {
+      "path": "certificates/index.html",
+      "bytes": 499,
+      "sha256": "76ee607e92348097f84074fcc244db227a6b4b3292cc09b1715e758f02169b7c"
+    },
+    {
+      "path": "index.html",
+      "bytes": 1055,
+      "sha256": "804fb467afdfa357554a5d8481fa6930884e723a5f98c8e5ca8251ec8042d64b"
+    },
+    {
+      "path": "package-lock.json",
+      "bytes": 28596,
+      "sha256": "c32511d9133a431ccd57f41f8cbf19a7d473535f03c1efe6b01a8bb2f8815f6f"
+    },
+    {
+      "path": "package.json",
+      "bytes": 227,
+      "sha256": "63ed49526e78762f2cc4eab8194ecac8e03deaeda39b521854a1d7959d675eea"
+    },
+    {
+      "path": "public/credentials/10alytics-hackathon.jpg",
+      "bytes": 115229,
+      "sha256": "dc0b072ccbf937177556ef29780dd66f371bce58bc41f9c8082f5d65585dd823"
+    },
+    {
+      "path": "public/credentials/10alytics-hackathon.pdf",
+      "bytes": 218857,
+      "sha256": "ef96ed24ffd20318e18f768e64ad0780cffa7716cec284bdd3d5d061d0fa2632"
+    },
+    {
+      "path": "public/credentials/datacamp-ai.jpg",
+      "bytes": 118109,
+      "sha256": "1291fd27c169a8bc9265d57a5f3acc94f3a728a86ebca475012ba9b5d54d1d13"
+    },
+    {
+      "path": "public/credentials/datacamp-ai.pdf",
+      "bytes": 154242,
+      "sha256": "b33f16f2cb25e740b99e14be50e517f7a67e002fbbaf4b98fe72bd81a584ca8a"
+    },
+    {
+      "path": "public/credentials/ts-academy.jpg",
+      "bytes": 102409,
+      "sha256": "dff2bd57f2a774ceb66602ea519f9e7bfc143806a91b1b692347bfa3545ffa4f"
+    },
+    {
+      "path": "public/credentials/ts-academy.pdf",
+      "bytes": 243903,
+      "sha256": "cfc62ea33f72783b46ab66d6c5b9963f792a9e778389e53d69ebca362e4fee13"
+    },
+    {
+      "path": "public/credentials/uniathena-python.jpg",
+      "bytes": 141733,
+      "sha256": "cde94e5e7062ef2ac78c668c290997ac6be2f4d1e60ec30a873187691e7f235d"
+    },
+    {
+      "path": "public/credentials/uniathena-python.pdf",
+      "bytes": 2040604,
+      "sha256": "0a86db85dc7ddd90be679fa1a41763e7920dca9e9bf487d683198d5a02fdf2cd"
+    },
+    {
+      "path": "public/credentials/zetaris-badge.png",
+      "bytes": 560226,
+      "sha256": "9ebc6b6948275606614d442224dbd7d8067b0ce6e7e4edb0df91bb41fafd90d9"
+    },
+    {
+      "path": "public/documents/Daniel_Johnson_CV.pdf",
+      "bytes": 58734,
+      "sha256": "dfaf61ca31a2b5f8cd8afd499a15a8c6ae15c852b3c7d726365789aebe9439ad"
+    },
+    {
+      "path": "public/favicon.svg",
+      "bytes": 249,
+      "sha256": "c8b4ffc98a7e7ca004c7cc5acb0c19f68a95f897d98f240d6276be427b0a782d"
+    },
+    {
+      "path": "src/Certificates.jsx",
+      "bytes": 4467,
+      "sha256": "d17f184f312b6fae6d0cd038ebaf561e457dd970af527888599ca3aa2288c0fb"
+    },
+    {
+      "path": "src/CircularGallery.tsx",
+      "bytes": 46281,
+      "sha256": "4694d9157558974b4f4dfe2ea47c9724a3915bab9ada7b145bf66a54669a4ef1"
+    },
+    {
+      "path": "src/Contact.jsx",
+      "bytes": 5329,
+      "sha256": "ae5c6db9e87ffbb41e0a33ee8b18971db0e1f3cd6f9a91f38649e29578cf9c13"
+    },
+    {
+      "path": "src/assets/angles.png",
+      "bytes": 83298,
+      "sha256": "3990d905695afcbfd85c44ff178210e00d37986a35b300dfae2e37b671c6eeb9"
+    },
+    {
+      "path": "src/assets/complaints-hq.png",
+      "bytes": 177027,
+      "sha256": "2872e180d6bbf9e0e15bd3b2e61a4ff16bc42405dea017af4df06694569fbf17"
+    },
+    {
+      "path": "src/assets/excelerate.png",
+      "bytes": 335040,
+      "sha256": "e6ccf77de2c9b0030150cf9cb6ed65e72940a71802517a89833598a219521e8a"
+    },
+    {
+      "path": "src/assets/tall-bridge.png",
+      "bytes": 94607,
+      "sha256": "0847e4f3d1e325e3a4efee82339a28b5e5f40079b38c7f22b6f170d731a18f14"
+    },
+    {
+      "path": "src/assets/where-is-my-rider.png",
+      "bytes": 293752,
+      "sha256": "2553aa569354db6c873f09d87519ad85ed17d5095b13139d1a73b754d824b1f2"
+    },
+    {
+      "path": "src/main.jsx",
+      "bytes": 25965,
+      "sha256": "0b044804d44af6713dfbf79f342d6c455aab77997f50d0e8b8bbd12c7cb4b158"
+    },
+    {
+      "path": "src/style.css",
+      "bytes": 28296,
+      "sha256": "22b6bd96cd0852124e933acbc99e6fd87187aeeb9512232e558775d931fc8b63"
+    },
+    {
+      "path": "vite.config.mjs",
+      "bytes": 194,
+      "sha256": "af112078253901b85f70a293759c39a4a8c876e23733e337d2675f04d61344d4"
+    },
+    {
+      "path": "VERIFICATION.md",
+      "bytes": 6163,
+      "sha256": "d8710789dd839c1e4ed5f705477cb97c881543d56499847ce0061948fe9ed2d2"
+    },
+    {
+      "path": "src/assets/daniel-at-work.webp",
+      "bytes": 43648,
+      "sha256": "8b3c6be8ae3a9d2de88ae22802c46e2fbd4cfe7f149855faeee33195b2bad136"
+    },
+    {
+      "path": "src/assets/daniel-portrait.webp",
+      "bytes": 33492,
+      "sha256": "e3e05d1b090799182bfe12aa898502651f295379fc4372a4d439a1234e4b17e2"
+    },
+    {
+      "path": "src/assets/tallbridge-home.webp",
+      "bytes": 65820,
+      "sha256": "f2862a4ae49397336eb3b75a9ed7d4a6badb337931b8c506d650ed703d79e4fe"
+    },
+    {
+      "path": "src/assets/tallbridge-language.webp",
+      "bytes": 47674,
+      "sha256": "ca6e559dadf386e10d1fd33bac402b198814c00d37a70f0cba2e3f0d322b294e"
+    },
+    {
+      "path": "src/assets/tallbridge-learner.webp",
+      "bytes": 31870,
+      "sha256": "e49d6700ae1909eaa0e0c0c39c5af7b8fce547ac5813dec5b2b57ccac5a45beb"
+    },
+    {
+      "path": "src/assets/tallbridge-roles.webp",
+      "bytes": 25474,
+      "sha256": "9224254ff88b430ea5b91c4b432ea7623cc51d30daad02c0d7fb06c765d10959"
+    },
+    {
+      "path": "src/assets/tallbridge-tutor.webp",
+      "bytes": 29948,
+      "sha256": "719f9f08dd680815a314556317050cb7cb1d0a2167b1ac91d2944c58011db8ff"
+    },
+    {
+      "path": "src/assets/tallbridge-verification.webp",
+      "bytes": 35098,
+      "sha256": "6c08e3ce02caac820072d7e2a3f3839b3d6eb409ff6b7823417bc02a98a15536"
+    }
+  ]
+}

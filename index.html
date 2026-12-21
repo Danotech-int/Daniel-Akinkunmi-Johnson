@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Daniel Akinkunmi Johnson, software engineering student building web and mobile applications.">
+<meta name="theme-color" content="#191a16">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Daniel Johnson · Software Engineer">
+<meta property="og:description" content="Web and mobile projects, skills, certificates, and contact details.">
+<meta property="og:type" content="website">
+<title>Daniel Akinkunmi Johnson · Software Engineering Portfolio</title>
+<script>
+let savedTheme;
+try { savedTheme = localStorage.getItem('portfolio-theme'); } catch {}
+document.documentElement.dataset.theme = savedTheme === 'light' || savedTheme === 'dark'
+  ? savedTheme : (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+</script>
+</head>
+<body><div id="root"></div><script type="module" src="/src/main.jsx"></script></body>
+</html>
